@@ -1,1 +1,1 @@
-Welcome to the spring-main-point wiki!
+- [객체 지향의 5가지 원칙(SOLID)](https://github.com/kyeongmin-log/spring-main-point/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-5%EA%B0%80%EC%A7%80-%EC%9B%90%EC%B9%99)
